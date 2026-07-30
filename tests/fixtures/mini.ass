@@ -1,0 +1,19 @@
+[Script Info]
+Title: mini test song
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: 男,微软雅黑,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,134
+Style: 女,微软雅黑,60,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,134
+Style: 合,微软雅黑,60,&H00FFFFFF,&H0000FF00,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,134
+Style: Default,微软雅黑,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,134
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.00,0:00:08.50,男,,0,0,0,,{\K50}城市{\K30}的{\K40}灯光
+Dialogue: 0,0:00:08.50,0:00:12.00,女,,0,0,0,,{\k30}照亮{\k40}夜的{\k50}方向
+Dialogue: 0,0:00:16.00,0:00:20.00,合,,0,0,0,,{\pos(960,980)}{\K40}我们{\K40}一起{\K40}歌唱
+Dialogue: 0,0:00:20.00,0:00:24.97,Default,,0,0,0,,{\fad(200,200)}{\K50}直到{\K50}天亮

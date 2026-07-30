@@ -1,0 +1,42 @@
+# OpenMontage — Backlot board + Studio agent, exposed for intranet use.
+#
+#   docker compose up -d --build      # build + start in the background
+#   docker compose logs -f            # follow logs
+#   docker compose down               # stop
+#
+# Reachable from other machines at  http://<this-host-LAN-IP>:4750
+# (find the IP with `ip addr` on Linux or `ipconfig` on Windows).
+services:
+  openmontage:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: openmontage:latest
+    container_name: openmontage
+    restart: unless-stopped
+
+    # API keys + MODEL_ID etc. are read from the repo-root .env at run time and
+    # injected as container env vars (the code reads os.environ). The file is
+    # NOT baked into the image. This file MUST exist — copy your configured one
+    # onto the deploy host, or set MODEL_ID=mock in it to run key-free.
+    env_file:
+      - .env
+    environment:
+      BACKLOT_PORT: "4750"
+      # PROJECTS_DIR defaults to /app/projects; override only to relocate output.
+      # OPENMONTAGE_PROJECTS_DIR: /app/projects
+
+    ports:
+      # host:container — change the LEFT number to publish a different LAN port,
+      # e.g. "8080:4750". The container always listens on 0.0.0.0 internally.
+      - "4750:4750"
+
+    volumes:
+      # Persist generated productions, agent sessions, and the thumbnail cache
+      # on the host so they survive `down`/rebuild and are inspectable.
+      - ./projects:/app/projects
+      - ./.studio:/app/.studio
+      - ./.backlot:/app/.backlot
+
+    # Chromium (Remotion/HyperFrames) can be memory-hungry; give it real /dev/shm.
+    shm_size: "1gb"

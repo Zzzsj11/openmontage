@@ -1,0 +1,8 @@
+# OpenMontage - Development Dependencies
+-r requirements.txt
+pytest>=8.0
+pytest-asyncio>=0.23
+httpx2>=2.0
+# E2E UI 测试（另需执行: python -m playwright install chromium）
+playwright>=1.60
+pytest-playwright>=0.8
