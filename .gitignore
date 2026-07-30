@@ -26,7 +26,17 @@ pipeline/
 tests/qa/output/
 
 # Project workspaces (generated assets, renders — all regenerable)
-projects/
+projects/*
+# Keep the noona MV project's text artifacts (storyboard, checkpoints, scripts);
+# large media below is still excluded by extension.
+!projects/noona-neomu-yeppeo-mv-01/
+projects/noona-neomu-yeppeo-mv-01/**/*.mp4
+projects/noona-neomu-yeppeo-mv-01/**/*.ts
+projects/noona-neomu-yeppeo-mv-01/**/*.wav
+projects/noona-neomu-yeppeo-mv-01/**/*.m4a
+projects/noona-neomu-yeppeo-mv-01/**/*.mp3
+projects/noona-neomu-yeppeo-mv-01/**/*.png
+projects/noona-neomu-yeppeo-mv-01/**/*.jpg
 
 # Corpus directories (downloaded stock clips, thumbnails, embeddings —
 # regenerable from source APIs via corpus_builder). Explicit rule even

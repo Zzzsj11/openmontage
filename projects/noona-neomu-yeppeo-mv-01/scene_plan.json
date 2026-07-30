@@ -1,0 +1,1041 @@
+{
+  "version": "1.0",
+  "style_playbook": "韩式青春MV_叙事性单恋",
+  "scenes": [
+    {
+      "id": "shot_01",
+      "type": "broll",
+      "description": "清晨空无一人的房间，白色窗帘在微风中轻轻飘动，阳光透过窗帘洒在木质地板上形成温暖的光斑。桌上放着一杯凉了的咖啡，旁边是一本翻开的笔记本。空气中浮动着细小的尘埃，在阳光下闪烁。",
+      "start_seconds": 0,
+      "end_seconds": 7,
+      "framing": "大远景",
+      "movement": "缓慢横摇",
+      "overlay_notes": "Lyrics: (前奏)",
+      "shot_language": {
+        "shot_size": "wide",
+        "camera_movement": "pan_left",
+        "lens_mm": 35,
+        "lighting_key": "golden_hour",
+        "depth_of_field": "deep",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "寂寥、宁静、回忆",
+      "narrative_role": "establish_context",
+      "information_role": "寂寥、宁静、回忆",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 01: 空房晨光",
+          "source": "generate",
+          "prompt": "韩式青春电影风格，静谧抒情氛围。清晨空房间，白色亚麻窗帘在微风中轻摆，阳光从窗户洒入在木地板上形成温暖光斑。桌上放着一杯凉咖啡和一本翻开的手写笔记本，纸上隐约可见韩文字迹。大远景，平视角度，缓慢横摇运镜，从左至右缓缓扫过房间，带出空间感与故事感。暖金色调，柔和晨光，空气中微尘在光柱中浮动，静谧而温柔。高清电影质感，画面稳定无变形，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ]
+    },
+    {
+      "id": "shot_02",
+      "type": "character_scene",
+      "description": "少年独自坐在窗边木椅上，晨光在他身上勾勒出柔和的轮廓。他侧脸对着镜头，目光凝视远方，嘴角带着一丝苦涩的微笑。窗外是城市清晨的轮廓。",
+      "start_seconds": 7,
+      "end_seconds": 14,
+      "framing": "近景",
+      "movement": "缓慢推进",
+      "overlay_notes": "Lyrics: (前奏)",
+      "shot_language": {
+        "shot_size": "medium_close",
+        "camera_movement": "dolly_in",
+        "lens_mm": 50,
+        "lighting_key": "golden_hour",
+        "depth_of_field": "shallow",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "思念、怀旧、淡淡忧伤",
+      "narrative_role": "establish_context",
+      "information_role": "思念、怀旧、淡淡忧伤",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 02: 窗边少年",
+          "source": "generate",
+          "prompt": "韩式青春电影风格，静谧抒情氛围。一位18岁韩系少年坐在窗边木椅上，深棕色短发微乱，穿白色宽松衬衫，清瘦身形，晨光勾勒出他的侧脸轮廓，微微侧头望向窗外远方，嘴角带着苦涩微笑。近景，平视角度，缓慢推进运镜，镜头缓缓靠近捕捉面部微表情。金色暖色调，逆光勾勒发丝轮廓，柔和晨光从窗户洒入。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "male_lead",
+          "emotion": "思念",
+          "action_sequence": [
+            "双手交握放在膝上，肩膀微微放松，目光凝视远方，嘴角带着苦涩的微笑，缓缓眨了下眼睛"
+          ],
+          "notes": "男主 in shot 02"
+        }
+      ]
+    },
+    {
+      "id": "shot_03",
+      "type": "character_scene",
+      "description": "秋日校园林荫道，金色落叶铺满小路，阳光透过树叶缝隙洒下斑驳光影。一位长发女子走在路上，裙摆随风轻扬，所有路过的男生都忍不住回头看她。少年站在人群后远远望着她。",
+      "start_seconds": 14,
+      "end_seconds": 23,
+      "framing": "全景",
+      "movement": "慢动作跟拍",
+      "overlay_notes": "Lyrics: 누난 너무 예뻐서 남자들이 가만 안 둬",
+      "shot_language": {
+        "shot_size": "medium_wide",
+        "camera_movement": "tracking_right",
+        "lens_mm": 35,
+        "lighting_key": "silhouette",
+        "depth_of_field": "deep",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "心动、仰慕、惊艳",
+      "narrative_role": "introduce_subject",
+      "information_role": "心动、仰慕、惊艳",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 03: 林荫道初见",
+          "source": "generate",
+          "prompt": "韩式青春MV风格，温暖回忆氛围。秋日校园林荫道，满地金黄落叶，阳光透过树叶缝隙洒下斑驳光影。一位24岁韩系长发女子，黑色长发中分披肩，穿米白色长款针织开衫和浅色长裙，在金色阳光下缓步行走，裙摆随风轻轻摆动。周圍男生纷纷回头注目。少年站在远处树下默默注视。全景，平视角度，慢动作跟拍运镜。暖金色秋日色调，逆光勾勒人物轮廓，斑驳树影洒落一地。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo，视频全程禁止出现外形、着装、配饰完全一致的人物，禁止生成同款分身、双胞胎效果。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "female_lead",
+          "emotion": "心动",
+          "action_sequence": [
+            "女主缓步走在林荫道上，长发随风飘动，手指轻轻拨了下被风吹乱的发丝，步伐轻盈自信",
+            "少年站在远处树下，目光追随着她的身影"
+          ],
+          "notes": "女主+路人 in shot 03"
+        }
+      ]
+    },
+    {
+      "id": "shot_04",
+      "type": "character_scene",
+      "description": "学校天台，傍晚时分天空泛着蓝紫色。少年独自靠在围栏边，低头轻声自语。城市天际线在远方展开。风吹动他的头发和衣角。",
+      "start_seconds": 23,
+      "end_seconds": 32,
+      "framing": "中景",
+      "movement": "固定",
+      "overlay_notes": "Lyrics: 흔들리는 그녀의 맘 사실 알고 있어",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "static",
+        "lens_mm": 50,
+        "lighting_key": "low_key",
+        "depth_of_field": "medium",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "失落、无奈、自省",
+      "narrative_role": "introduce_subject",
+      "information_role": "失落、无奈、自省",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 04: 天台独语",
+          "source": "generate",
+          "prompt": "韩式青春电影风格，忧伤氛围。学校天台傍晚，蓝紫色天空泛着暮色余晖，城市天际线在远方展开。18岁少年靠在铁网围栏边，双手撑在栏杆上微微低头，风吹动他的深棕色碎发和白色衬衫衣角，他抬眼望向远方，轻轻叹了口气。中景，微微仰视角度，固定镜头，沉稳构图。蓝紫暮色调，天空自然光，微风吹拂的静谧感。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "male_lead",
+          "emotion": "失落",
+          "action_sequence": [
+            "双手撑在围栏上，微微低头，肩膀轻轻起伏，风吹动发丝，他抬眼看着远方叹了口气"
+          ],
+          "notes": "男主 in shot 04"
+        }
+      ]
+    },
+    {
+      "id": "shot_05",
+      "type": "character_scene",
+      "description": "温馨的小咖啡馆，阳光透过玻璃窗，窗外街景模糊。两人面对面坐着，女子低头搅动咖啡杯，眼神闪烁躲闪，笑得勉强。少年直视着她，眼中有不安和心酸。",
+      "start_seconds": 32,
+      "end_seconds": 44,
+      "framing": "近景",
+      "movement": "缓慢推近",
+      "overlay_notes": "Lyrics: 아마 그녀는 어린 내가 부담스러운가봐 날 바라보는 눈빛이 말해주잖아",
+      "shot_language": {
+        "shot_size": "medium_close",
+        "camera_movement": "dolly_in",
+        "lens_mm": 50,
+        "lighting_key": "natural",
+        "depth_of_field": "shallow",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "心酸、距离感、不安",
+      "narrative_role": "build_tension",
+      "information_role": "心酸、距离感、不安",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 05: 咖啡馆距离",
+          "source": "generate",
+          "prompt": "韩式青春电影风格，微妙的紧张氛围。温馨小咖啡馆，午后阳光透过玻璃窗洒在木桌面上，空气中飘浮着细微的咖啡香气。24岁长发女子和18岁少年面对面坐着，女子低头搅动咖啡，目光闪躲不愿直视，嘴角挂着勉强的礼貌微笑。少年直直望着她，眼神中有不安和心酸，放在桌上的手指微微攥紧。近景，平视角度，缓慢推近运镜，镜头缓缓靠近捕捉两人微妙的表情互动。暖黄色室内调，窗外自然侧光，咖啡蒸汽在光线下袅袅升腾。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo，视频全程禁止出现外形、着装、配饰完全一致的人物，禁止生成同款分身、双胞胎效果。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "female_lead",
+          "emotion": "心酸",
+          "action_sequence": [
+            "女子低头搅动咖啡，手指握紧杯柄却不喝，微微侧头避开视线，嘴角勉强牵起礼貌的微笑",
+            "少年直视着她，双手放在桌上微微攥紧，喉结轻轻滚动"
+          ],
+          "notes": "男女主 in shot 05"
+        }
+      ]
+    },
+    {
+      "id": "shot_06",
+      "type": "character_scene",
+      "description": "少年站在汉江边，夕阳将天空染成橙红色和紫色，宽阔的江水倒映着晚霞。他独自面对江水，背影孤独而坚定。远处有桥梁剪影。",
+      "start_seconds": 44,
+      "end_seconds": 50,
+      "framing": "远景",
+      "movement": "固定",
+      "overlay_notes": "Lyrics: 끝이 다가 오는걸 가슴이 말해준다",
+      "shot_language": {
+        "shot_size": "medium_wide",
+        "camera_movement": "static",
+        "lens_mm": 35,
+        "lighting_key": "golden_hour",
+        "depth_of_field": "deep",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "宿命、沉重、预感",
+      "narrative_role": "deliver_payload",
+      "information_role": "宿命、沉重、预感",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 06: 汉江余晖",
+          "source": "generate",
+          "prompt": "电影级MV风格，壮丽伤感氛围。汉江边傍晚，广阔的天空被夕阳染成橙红与紫色渐变，宽阔的江水倒映着晚霞，远处大桥剪影。18岁少年独自站在江边，双手插在裤袋里，面朝江水静静站立，剪影映在绚丽的天空背景上，他闭上眼深呼吸。远景，平视角度，固定镜头，构图讲究三分法。壮丽的橙紫暮色，天空与水面的色彩交织。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "male_lead",
+          "emotion": "宿命",
+          "action_sequence": [
+            "双手插在裤袋里，面向江水静静站立，肩膀微微起伏，闭上眼睛深呼吸，再缓缓睁开"
+          ],
+          "notes": "男主 in shot 06"
+        }
+      ]
+    },
+    {
+      "id": "shot_07",
+      "type": "character_scene",
+      "description": "春日阳光下，女子站在樱花树旁，回头一笑。花瓣在空中飘落，阳光洒在她脸上，美得令人屏息。",
+      "start_seconds": 50,
+      "end_seconds": 55,
+      "framing": "特写",
+      "movement": "慢动作",
+      "overlay_notes": "Lyrics: 누난 너무 예뻐",
+      "shot_language": {
+        "shot_size": "close_up",
+        "camera_movement": "static",
+        "lens_mm": 85,
+        "lighting_key": "natural",
+        "depth_of_field": "shallow",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "惊艳、心动、美丽",
+      "narrative_role": "deliver_payload",
+      "information_role": "惊艳、心动、美丽",
+      "hero_moment": true,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 07: 惊艳回眸",
+          "source": "generate",
+          "prompt": "韩式青春MV风格，浪漫唯美氛围。春日樱花树下，粉色花瓣在微风中缓缓飘落。24岁长发女子站在树下，身穿浅色衬衫，缓缓转头回眸一笑，笑容灿烂温暖，黑发随动作轻轻摆动，阳光照亮她的面容，眼中映着光点。特写，平视角度，慢动作运镜，捕捉回眸瞬间的美丽与心动。暖粉色春日调，柔和自然光，花瓣在空中飘浮。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "female_lead",
+          "emotion": "惊艳",
+          "action_sequence": [
+            "她缓缓转头看向镜头方向，发丝随动作轻轻摆动，嘴角绽放出灿烂的笑容，眼睛弯成月牙形"
+          ],
+          "notes": "女主 in shot 07"
+        }
+      ]
+    },
+    {
+      "id": "shot_08",
+      "type": "character_scene",
+      "description": "昏暗的房间，少年坐在床上看着手机里她的照片。屏幕的微光照亮他的脸，他眼中的光芒从迷恋渐渐变为疲惫。",
+      "start_seconds": 55,
+      "end_seconds": 63,
+      "framing": "近景",
+      "movement": "缓慢推近",
+      "overlay_notes": "Lyrics: 그 그녀를 보는 나는 미쳐 하지만 이젠 지쳐",
+      "shot_language": {
+        "shot_size": "medium_close",
+        "camera_movement": "dolly_in",
+        "lens_mm": 50,
+        "lighting_key": "low_key",
+        "depth_of_field": "shallow",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "矛盾、疲惫、挣扎",
+      "narrative_role": "deliver_payload",
+      "information_role": "矛盾、疲惫、挣扎",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 08: 照片凝望",
+          "source": "generate",
+          "prompt": "韩式青春电影风格，沉静内心戏氛围。昏暗房间中，18岁少年坐在床边看着手机屏幕，手机冷光照亮他的脸，神色从温柔的迷恋逐渐转为身心的疲惫，他盯着屏幕看了很久，然后轻轻放下手机，用手揉了揉发酸的眼睛。近景，微微俯视角度，缓慢推近运镜，逐渐聚焦在眼中的情绪变化。暗蓝冷色调为主，手机屏幕冷白光作为唯一光源，周围黑暗衬托出孤独感。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "male_lead",
+          "emotion": "矛盾",
+          "action_sequence": [
+            "低头看着手机屏幕，手指轻轻划过屏幕，目光从温柔逐渐变得黯淡，深吸一口气放下手机，用手揉了揉眼睛"
+          ],
+          "notes": "男主 in shot 08"
+        }
+      ]
+    },
+    {
+      "id": "shot_09",
+      "type": "transition",
+      "description": "快速切换的抽象画面：阳光透过树叶的碎片光影、女子的背影逐渐走远、两只手的指尖触碰又分开、空荡的咖啡店里两杯未喝完的咖啡、被风吹落的樱花花瓣。",
+      "start_seconds": 63,
+      "end_seconds": 71,
+      "framing": "蒙太奇空镜",
+      "movement": "快切蒙太奇",
+      "overlay_notes": "Lyrics: Replay replay replay 추억이 내 맘을 할퀴어",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "handheld",
+        "lens_mm": 50,
+        "lighting_key": "overcast_soft",
+        "depth_of_field": "deep",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "痛苦、混乱、回忆",
+      "narrative_role": "deliver_payload",
+      "information_role": "痛苦、混乱、回忆",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 09: 记忆碎片",
+          "source": "generate",
+          "prompt": "韩式青春MV风格，蒙太奇意识流。快速切换的碎片记忆画面：阳光透过树枝洒下的斑驳光影，女子背影渐行渐远，两只手指尖轻轻触碰又分开，桌上两杯已冷掉的咖啡，风吹落花瓣飘散在空中。镜头交织暖金色回忆与冷蓝现实。多种景别，快切蒙太奇运镜。冷暖色调交替，暖色回忆片段闪切冷色现实。高清电影质感，画面稳定无变形，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ]
+    },
+    {
+      "id": "shot_10",
+      "type": "character_scene",
+      "description": "夜晚游乐场，摩天轮的彩灯闪烁。女子拉着少年的手开心地笑，旋转木马的灯光照亮她的笑脸。少年看着她，脸上露出幸福而骄傲的笑容。",
+      "start_seconds": 71,
+      "end_seconds": 80,
+      "framing": "中景",
+      "movement": "缓慢环绕",
+      "overlay_notes": "Lyrics: 누난 나의 MVP 부러움에 뿌듯했지",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "orbital",
+        "lens_mm": 50,
+        "lighting_key": "natural",
+        "depth_of_field": "medium",
+        "color_temperature": "neutral"
+      },
+      "shot_intent": "幸福、甜蜜、骄傲",
+      "narrative_role": "introduce_subject",
+      "information_role": "幸福、甜蜜、骄傲",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 10: 游乐场笑声",
+          "source": "generate",
+          "prompt": "韩式青春MV风格，甜蜜回忆氛围。夜晚游乐场，摩天轮上的彩灯在夜空中闪烁，旋转木马音乐飘荡。24岁长发女子拉着18岁少年的手开心地指向远处，笑容灿烂，眼睛被霓虹灯照亮。少年注视着她，脸上浮现幸福而骄傲的微笑。中景，平视角度，缓慢环绕运镜，镜头环绕两人捕捉甜蜜互动。彩色霓虹色调，游乐园暖色灯光照亮面容，背景虚化的彩灯光斑。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo，视频全程禁止出现外形、着装、配饰完全一致的人物，禁止生成同款分身、双胞胎效果。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "female_lead",
+          "emotion": "幸福",
+          "action_sequence": [
+            "女子拉着少年的手指着远处的摩天轮，笑着说着什么，眼睛闪闪发亮",
+            "少年看着她，嘴角上扬，眼神中充满爱意和骄傲"
+          ],
+          "notes": "男女主 in shot 10"
+        }
+      ]
+    },
+    {
+      "id": "shot_11",
+      "type": "character_scene",
+      "description": "夜晚雨后的街道，路灯在湿润的柏油路上反射出温暖的光晕。少年独自走在空无一人的街上，雨水顺着他的脸颊滑落，分不清是雨还是泪。",
+      "start_seconds": 80,
+      "end_seconds": 90,
+      "framing": "中景",
+      "movement": "跟拍",
+      "overlay_notes": "Lyrics: 제발 이 손을 놓지 말자던 나의 다짐은 어느 순간부터 거짓인걸 알아",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "tracking_right",
+        "lens_mm": 50,
+        "lighting_key": "tungsten_warm",
+        "depth_of_field": "medium",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "幻灭、自嘲、痛苦",
+      "narrative_role": "introduce_subject",
+      "information_role": "幻灭、自嘲、痛苦",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 11: 雨街独行",
+          "source": "generate",
+          "prompt": "韩式青春电影风格，孤独伤感氛围。夜晚雨后的空荡街道，路灯在湿润柏油路上反射出温暖光晕，空气中弥漫着雨后湿润的气息。18岁少年穿着深色外套双手插袋，独自缓步走在雨中，低着头任由雨水打湿头发和脸。走到路灯下时停下脚步，仰头望着路灯呼出一口白气。中景，俯视角度，跟拍运镜跟随人物行走。冷蓝与暖黄双色调，路灯暖光照射人物，周围冷蓝色夜雾，湿润路面反射画面。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "male_lead",
+          "emotion": "幻灭",
+          "action_sequence": [
+            "双手插在外套口袋里缓步走在雨中，脚步沉重，低着头任由雨水打在脸上，走到路灯下停住脚步仰头看灯，深呼吸"
+          ],
+          "notes": "男主 in shot 11"
+        }
+      ]
+    },
+    {
+      "id": "shot_12",
+      "type": "character_scene",
+      "description": "温馨小酒吧，女子和朋友们在角落谈笑风生，姿态放松自在。少年独自坐在吧台边远远看着，她拍了拍他的肩，像对待一个弟弟一样自然地笑了一下，然后转身回到朋友中。他的眼神彻底黯淡了。",
+      "start_seconds": 90,
+      "end_seconds": 102,
+      "framing": "中景",
+      "movement": "交替对切",
+      "overlay_notes": "Lyrics: 아마 그녀는 착한 내가 별 재미없었나봐 날 대하는 몸짓이 말하고 있잖아",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "steadicam",
+        "lens_mm": 50,
+        "lighting_key": "tungsten_warm",
+        "depth_of_field": "medium",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "心碎、明白、落差",
+      "narrative_role": "build_tension",
+      "information_role": "心碎、明白、落差",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 12: 两个世界",
+          "source": "generate",
+          "prompt": "韩式青春电影风格，冷热对比氛围。温馨小酒吧，暖光弥漫。24岁长发女子和朋友们在吧台角落开心谈笑，笑得自由自在。18岁少年独自坐在另一侧吧台边，远远望着她。女子走过来笑着拍拍他的肩，像对弟弟一样自然，说了句话就回去朋友身边。少年僵硬地笑了笑，等她转身后表情瞬间黯淡下来。中景，平视角度，交替对切运镜。暖黄酒吧色调，女子区域明亮温暖，少年独自区域光线偏暗，冷暖对比。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo，视频全程禁止出现外形、着装、配饰完全一致的人物，禁止生成同款分身、双胞胎效果。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "female_lead",
+          "emotion": "心碎",
+          "action_sequence": [
+            "女子和朋友说笑时不自觉拨弄头发，笑声清脆",
+            "女子走过来拍拍少年的肩，微笑说了句话又走回朋友身边",
+            "少年僵硬地笑了笑，等女子转身后表情瞬间黯淡"
+          ],
+          "notes": "男女主 in shot 12"
+        }
+      ]
+    },
+    {
+      "id": "shot_13",
+      "type": "character_scene",
+      "description": "繁忙的十字路口，人潮车流快速穿梭。少年站在路口中央，周围人潮车流化作模糊的运动线条，只有他静止不动，像时间在他身上停止了。",
+      "start_seconds": 102,
+      "end_seconds": 110,
+      "framing": "远景",
+      "movement": "固定",
+      "overlay_notes": "Lyrics: 끝이 다가 오는걸 가슴이 소리친다 이별 앞에서",
+      "shot_language": {
+        "shot_size": "medium_wide",
+        "camera_movement": "static",
+        "lens_mm": 35,
+        "lighting_key": "overcast_soft",
+        "depth_of_field": "deep",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "绝望、定格、孤独",
+      "narrative_role": "deliver_payload",
+      "information_role": "绝望、定格、孤独",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 13: 十字路口",
+          "source": "generate",
+          "prompt": "电影级MV风格，靜止與流動的對比。繁忙的城市十字路口，灰濛濛的天空，人潮車流快速穿梭，行人腳步匆忙形成運動模糊。18岁少年獨自站在路口中央，靜止不動，像被時間定格，周圍的一切都在快速流動，只有他像孤島般靜止。远景，俯视角度，固定镜头，利用人群与主体的动静对比制造张力。灰蓝冷色调，阴天色温，均匀漫射光。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "male_lead",
+          "emotion": "绝望",
+          "action_sequence": [
+            "站在十字路口中间，周围人潮在运动模糊中穿梭，他静静站着像被定格，眼神空洞望向前方，肩膀微微起伏"
+          ],
+          "notes": "男主 in shot 13"
+        }
+      ]
+    },
+    {
+      "id": "shot_14",
+      "type": "character_scene",
+      "description": "樱花树下，花瓣纷飞如雪。女子靠在树边看着漫天花瓣，美得像一幅画。少年站在几步之外看着她，眼神中混合着痴迷和悲伤——他知道这是最后一次约会了。",
+      "start_seconds": 110,
+      "end_seconds": 115,
+      "framing": "中景",
+      "movement": "慢动作环绕",
+      "overlay_notes": "Lyrics: 누난 너무 예뻐",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "orbital",
+        "lens_mm": 50,
+        "lighting_key": "overcast_soft",
+        "depth_of_field": "medium",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "最后的美好、不舍",
+      "narrative_role": "deliver_payload",
+      "information_role": "最后的美好、不舍",
+      "hero_moment": true,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 14: 樱花诀别",
+          "source": "generate",
+          "prompt": "韩式青春MV风格，凄美浪漫氛围。春日樱花树下，粉色花瓣如雪般纷纷飘落，阳光透过花枝洒下柔和光影。24岁长发女子靠在树干上，仰头望着漫天飞舞的花瓣，伸手接住一片微笑。18岁少年站在几步之外看着这一幕，目光中混合着痴迷与悲伤，不再靠近。中景，平视角度，慢动作环绕运镜，镜头围绕两人缓慢旋转。粉白色樱花调，柔和漫射光，花瓣透亮在半空中飘浮。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo，视频全程禁止出现外形、着装、配饰完全一致的人物，禁止生成同款分身、双胞胎效果。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "female_lead",
+          "emotion": "最后的美好",
+          "action_sequence": [
+            "女子靠在樱花树干上，仰头望着飘落的花瓣，伸出手接住一片，微笑",
+            "少年站在一旁注视着她，没有靠近，眼中带着最后的不舍与悲伤"
+          ],
+          "notes": "男女主 in shot 14"
+        }
+      ]
+    },
+    {
+      "id": "shot_15",
+      "type": "transition",
+      "description": "快速切换：两人在街上争吵→少年独自在房间里踱步→女子摔门而去→少年捂脸蹲在地上→和解拥抱的碎片→又开始争吵。迅速的循环。",
+      "start_seconds": 115,
+      "end_seconds": 123,
+      "framing": "快剪蒙太奇",
+      "movement": "手持快切",
+      "overlay_notes": "Lyrics: Make up shake up break up 추억이 내 맘을 할퀴어",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "handheld",
+        "lens_mm": 50,
+        "lighting_key": "tungsten_warm",
+        "depth_of_field": "deep",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "疲惫、崩溃、循环",
+      "narrative_role": "deliver_payload",
+      "information_role": "疲惫、崩溃、循环",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 15: 循环迷局",
+          "source": "generate",
+          "prompt": "电影级MV风格，快节奏碎片蒙太奇。快速切换一系列冲突画面：两人在街头争吵，女子转身离去；少年独自在房间焦躁踱步，双手抓头；女子摔门离去；少年捂脸蹲在地上；和解时两人紧紧拥抱的手部特写；又开始争吵的画面。多种景别交替，手持快切运镜。冷暖色调交替闪切，争吵偏冷蓝，和解偏暖黄。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo，视频全程禁止出现外形、着装、配饰完全一致的人物，禁止生成同款分身、双胞胎效果。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "female_lead",
+          "emotion": "疲惫",
+          "action_sequence": [
+            "争吵时女子转身离去少年伸手想拉住她；独处时少年在房间焦躁踱步；和好时两人紧紧拥抱；再次争吵时女子摔门"
+          ],
+          "notes": "男女主 in shot 15"
+        }
+      ]
+    },
+    {
+      "id": "shot_16",
+      "type": "character_scene",
+      "description": "少年蜷缩在床上，身体缩成一团。昏暗的房间里只有窗外透进一丝微光。他的肩膀微微颤抖，像在无声哭泣。然后渐渐平静下来。",
+      "start_seconds": 123,
+      "end_seconds": 129,
+      "framing": "俯拍",
+      "movement": "缓慢拉升",
+      "overlay_notes": "Lyrics: 아파서 이젠 맘을 고쳐",
+      "shot_language": {
+        "shot_size": "wide",
+        "camera_movement": "static",
+        "lens_mm": 35,
+        "lighting_key": "overcast_soft",
+        "depth_of_field": "deep",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "疼痛、自愈、决定",
+      "narrative_role": "deliver_payload",
+      "information_role": "疼痛、自愈、决定",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 16: 蜷缩疗伤",
+          "source": "generate",
+          "prompt": "韩式青春电影风格，脆弱內心氛围。昏暗的房间里，18岁少年蜷缩在床上如同婴儿般的姿势，身体微微颤抖，无声的悲伤。窗外透进一缕冷色微光，在黑暗中勾勒出他的身体轮廓。过了一会，他的身体渐渐放松，呼吸变得平稳。俯拍，鸟瞰角度，缓慢拉升运镜从近景缓缓拉高，展现孤独感。暗蓝冷色调，窗外冷色微光为主光源，大量阴影衬托脆弱。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "male_lead",
+          "emotion": "疼痛",
+          "action_sequence": [
+            "蜷缩成胎儿的姿势躺在床上，身体微微颤抖，手指攥紧被角，几分钟后渐渐放松，呼吸变得平稳"
+          ],
+          "notes": "男主 in shot 16"
+        }
+      ]
+    },
+    {
+      "id": "shot_17",
+      "type": "character_scene",
+      "description": "女子独自站在窗边，窗玻璃上雨痕蜿蜒。她望着窗外的雨景，表情空洞而遥远。城市的灯光在雨夜中模糊成光晕。这一刻，她看起来如此孤独。",
+      "start_seconds": 129,
+      "end_seconds": 140,
+      "framing": "中景",
+      "movement": "缓慢平移",
+      "overlay_notes": "Lyrics: 아 아 아름다운 그녀는 아직까지 누구와 진실된 사랑의 맛을 본적이 없는게 분명해",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "pan_right",
+        "lens_mm": 50,
+        "lighting_key": "natural",
+        "depth_of_field": "medium",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "孤独、空洞、洞察",
+      "narrative_role": "comparison",
+      "information_role": "孤独、空洞、洞察",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 17: 窗前独影",
+          "source": "generate",
+          "prompt": "韩式青春电影风格，靜默孤獨氛围。雨夜，女子独自站在落地窗前，窗玻璃上雨水蜿蜒流下。她侧身对着镜头，一只手轻轻贴在玻璃上，目光望向窗外模糊的城市灯火，表情空洞而遥远，像在思考什么又像什么都没想。中景，侧光角度，缓慢平移运镜，镜头从左至右缓缓移动。冷蓝青灰色调，窗外城市夜光为冷色光源，室内一侧昏暗，侧光勾勒出她的孤独侧影。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "female_lead",
+          "emotion": "孤独",
+          "action_sequence": [
+            "侧身站在窗边，一只手轻轻贴在玻璃上，目光望向远方雨幕，手指在玻璃上无意识划动，眼神放空"
+          ],
+          "notes": "女主 in shot 17"
+        }
+      ]
+    },
+    {
+      "id": "shot_18",
+      "type": "character_scene",
+      "description": "车流穿梭的街道，少年站在一边，女子站在另一边。车辆在他们之间川流不息，像一道无法跨越的鸿沟。两人隔街相望，没有靠近。",
+      "start_seconds": 140,
+      "end_seconds": 148,
+      "framing": "远景",
+      "movement": "固定",
+      "overlay_notes": "Lyrics: 아 아 아쉽게도 그녀는 아직 어린 나에겐 진실된 사랑의 마음을 받을 수 없는지",
+      "shot_language": {
+        "shot_size": "medium_wide",
+        "camera_movement": "static",
+        "lens_mm": 35,
+        "lighting_key": "tungsten_warm",
+        "depth_of_field": "deep",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "理解、距离、释然",
+      "narrative_role": "comparison",
+      "information_role": "理解、距离、释然",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 18: 街的两端",
+          "source": "generate",
+          "prompt": "韩式青春电影风格，遗憾距離氛围。傍晚车流穿梭的街道，18岁少年站在街的一边，24岁女子站在街的另一边，车辆在他们之间川流不息，形成一道无法跨越的视觉屏障。两人隔街相望，没有人迈出脚步走向对方。远景，平视角度，固定镜头，利用街道和车流构建画面纵深感。冷蓝暮色，黄昏时分路灯初亮，街道两侧冷暖光混杂。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo，视频全程禁止出现外形、着装、配饰完全一致的人物，禁止生成同款分身、双胞胎效果。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "female_lead",
+          "emotion": "理解",
+          "action_sequence": [
+            "少年站在街这边，双手插袋，望着对面的她",
+            "女子站在街对面，也望着他，但没有要过马路的动作",
+            "两人之间车流穿梭，形成视觉屏障"
+          ],
+          "notes": "男女主 in shot 18"
+        }
+      ]
+    },
+    {
+      "id": "shot_19",
+      "type": "character_scene",
+      "description": "她的脸充满画面——温暖阳光下，她的眼睛清澈如水，嘴唇微启，肌肤在光线下透亮。这是少年记忆中她最美的样子，也是最后一次凝望。",
+      "start_seconds": 148,
+      "end_seconds": 155,
+      "framing": "大特写",
+      "movement": "固定",
+      "overlay_notes": "Lyrics: 누난 너무 예뻐",
+      "shot_language": {
+        "shot_size": "close_up",
+        "camera_movement": "static",
+        "lens_mm": 85,
+        "lighting_key": "natural",
+        "depth_of_field": "shallow",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "最后的爱、记忆中的美",
+      "narrative_role": "deliver_payload",
+      "information_role": "最后的爱、记忆中的美",
+      "hero_moment": true,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 19: 最后一眼",
+          "source": "generate",
+          "prompt": "韩式青春MV风格，最後凝望氛围。溫暖陽光下，女子面容的特寫充滿畫面，她的眼睛清澈如水帶著一絲歉意，肌膚在柔和光線中透亮，微風拂過她的髮絲，她微微偏頭看向鏡頭方向，嘴唇微動像想說甚麼卻沒說出口。大特写，平视角度，固定镜头，捕捉面部所有细腻表情。暖金色柔光，柔和自然前侧光，皮肤透亮，瞳孔中映着光点。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "female_lead",
+          "emotion": "最后的爱",
+          "action_sequence": [
+            "微微偏头，眼睛看向镜头方向，眼中带着一丝温柔和歉意，嘴唇微微动了动像想说什么却没说出口"
+          ],
+          "notes": "女主 in shot 19"
+        }
+      ]
+    },
+    {
+      "id": "shot_20",
+      "type": "character_scene",
+      "description": "少年回到最初的那条林荫道——但现在是冬天，树枝光秃，满地落叶。他独自站在当初第一次看见她的地方，风起时落叶纷飞。他闭上眼睛，再睁开时，嘴角出现一丝释然的弧度。",
+      "start_seconds": 155,
+      "end_seconds": 167,
+      "framing": "中景→远景",
+      "movement": "缓慢拉远",
+      "overlay_notes": "Lyrics: 그 그녀를 보는 나는 미쳐 하지만 이젠 지쳐 Replay replay replay",
+      "shot_language": {
+        "shot_size": "medium_wide",
+        "camera_movement": "dolly_out",
+        "lens_mm": 35,
+        "lighting_key": "natural",
+        "depth_of_field": "medium",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "疲倦、释然、放下",
+      "narrative_role": "resolution",
+      "information_role": "疲倦、释然、放下",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 20: 叶落归根",
+          "source": "generate",
+          "prompt": "韩式青春电影风格，時光流轉氛围。冬天的林荫道，树枝光秃，满地枯黄落叶。18岁少年独自站在最初遇见她的地方，双手插在深色外套口袋里，风起时落叶从他身边打着旋飘过。他环顾四周，闭眼深呼吸，再睁开眼时嘴角浮现一丝释然的微微弧度。中景到远景，平视角度，缓慢拉远运镜，镜头缓缓远离展现季节变迁和物是人非。枯黄灰蓝色调，冬日低角度冷冽阳光。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "male_lead",
+          "emotion": "疲倦",
+          "action_sequence": [
+            "站在空无一人的林荫道上，环顾四周，双手插在口袋里，风起时落叶从他身边飘过，他闭上眼睛深呼吸，再睁开眼时嘴角微微上扬带着释然"
+          ],
+          "notes": "男主 in shot 20"
+        }
+      ]
+    },
+    {
+      "id": "shot_21",
+      "type": "character_scene",
+      "description": "夜晚的公车上，少年靠窗坐着。车窗外城市灯光如流萤般滑过，他的脸映在车窗玻璃上与窗外灯火重叠。他嘴角带着淡淡的微笑，眼里有回忆也有释怀。",
+      "start_seconds": 167,
+      "end_seconds": 178,
+      "framing": "近景",
+      "movement": "固定",
+      "overlay_notes": "Lyrics: 누난 너무 예뻐 I keep thinkin' 'bout you",
+      "shot_language": {
+        "shot_size": "medium_close",
+        "camera_movement": "static",
+        "lens_mm": 50,
+        "lighting_key": "overcast_soft",
+        "depth_of_field": "shallow",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "淡淡的思念、平静",
+      "narrative_role": "resolution",
+      "information_role": "淡淡的思念、平静",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 21: 夜车流光",
+          "source": "generate",
+          "prompt": "韩式青春电影风格，流動回憶氛围。夜晚的公交车内，18岁少年靠窗坐着，头轻轻靠在冰冷玻璃上。车窗外城市夜景的流光快速滑过，他的脸映在玻璃上与窗外灯火重叠形成双重影像。他望着窗外出神，嘴角带着淡淡的微笑，手指在膝上轻轻打着拍子。近景，平视角度，固定镜头，利用车窗反射制造层次感。暖蓝交织色调，车内暖色灯光与窗外冷色夜景在玻璃上交叠。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "male_lead",
+          "emotion": "淡淡的思念",
+          "action_sequence": [
+            "靠窗坐着，头微微靠在玻璃上，目光望向窗外流动的灯火，嘴角带着若有若无的淡笑，手指在膝上轻轻跟着音乐打拍子"
+          ],
+          "notes": "男主 in shot 21"
+        }
+      ]
+    },
+    {
+      "id": "shot_22",
+      "type": "character_scene",
+      "description": "梦境般的画面：樱花树下，女子转身回眸，笑容温暖如初。但她渐渐变得透明，像迷雾一样消散。少年伸手想抓住什么，却只握住了一片花瓣。",
+      "start_seconds": 178,
+      "end_seconds": 191,
+      "framing": "中景",
+      "movement": "梦幻慢动作",
+      "overlay_notes": "Lyrics: I keep dreaming 'bout you 누난 예뻐",
+      "shot_language": {
+        "shot_size": "medium",
+        "camera_movement": "static",
+        "lens_mm": 50,
+        "lighting_key": "tungsten_warm",
+        "depth_of_field": "medium",
+        "color_temperature": "cool"
+      },
+      "shot_intent": "梦与现实的交界",
+      "narrative_role": "resolution",
+      "information_role": "梦与现实的交界",
+      "hero_moment": false,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 22: 幻梦残影",
+          "source": "generate",
+          "prompt": "韩式青春MV风格，夢幻消散氛围。夢境般的畫面，女子站在漫天飛舞的櫻花中，轉身回眸微笑，笑容溫暖如初。但她的身影漸漸變得半透明，像被風吹散的霧氣一樣消融在空氣中。少年伸手想去抓住她，手指穿過消散的幻影，低頭看見手中只剩一片花瓣。中景，平视角度，梦幻慢动作运镜，画面带着柔光与叠影。暖粉色到冷白色的颜色过渡，梦境绚丽的色彩逐渐褪去。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "female_lead",
+          "emotion": "梦与现实的交界",
+          "action_sequence": [
+            "女子站在樱花雨中回眸微笑，身影渐渐变得半透明如雾般消散",
+            "少年伸手向前，手指穿过消散的幻影，低头看着手中的一片花瓣"
+          ],
+          "notes": "女主 in shot 22"
+        }
+      ]
+    },
+    {
+      "id": "shot_23",
+      "type": "character_scene",
+      "description": "少年坐在书桌前，将笔记本合上。封面上写着'Noona'。他站起身，看了一眼窗外初升的阳光，推开门走出了房间。镜头停留在桌上那本合上的笔记本上，窗外的阳光洒在封面上——那是最後卻永恆的告白。",
+      "start_seconds": 191,
+      "end_seconds": 206,
+      "framing": "近景→远景",
+      "movement": "缓慢拉远",
+      "overlay_notes": "Lyrics: 진실된 사랑의 마음을",
+      "shot_language": {
+        "shot_size": "medium_wide",
+        "camera_movement": "dolly_out",
+        "lens_mm": 35,
+        "lighting_key": "tungsten_warm",
+        "depth_of_field": "shallow",
+        "color_temperature": "warm"
+      },
+      "shot_intent": "释怀、成长、向前",
+      "narrative_role": "resolution",
+      "information_role": "释怀、成长、向前",
+      "hero_moment": true,
+      "texture_keywords": [
+        "cinematic",
+        "film_grain",
+        "korean_drama_aesthetic"
+      ],
+      "required_assets": [
+        {
+          "type": "ai_generated_video",
+          "description": "Shot 23: 告别与前行",
+          "source": "generate",
+          "prompt": "韩式青春电影风格，新的開始氛围。清晨，18岁少年坐在书桌前，在笔记本上写完最后一行字，然后缓缓合上笔记本。他短暂凝视封面上'Noona'这个字，指尖轻轻抚摸封面，随后站起身，拿起外套走向门口。在门口短暂停留没有回头，推开门走进金色阳光里。镜头停留在桌上那本合上的笔记本上，晨光洒在封面上。近景到远景，平视角度，缓慢拉远运镜，最后定格在笔记本上。温暖晨光，初升金色阳光照亮桌面，光影柔和。高清电影质感，人物面部稳定不变形、五官清晰、动作连贯自然，保持无字幕，不要生成水印，不要生成Logo。"
+        }
+      ],
+      "character_actions": [
+        {
+          "character_id": "male_lead",
+          "emotion": "释怀",
+          "action_sequence": [
+            "坐在桌前认真地写下最后一行字，然后缓缓合上笔记本，指尖在封面上停留片刻",
+            "站起身，拿起外套走向门口，在门口停了一下但没有回头，推开门走进阳光里"
+          ],
+          "notes": "男主 in shot 23"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "project_title": "누난 너무 예뻐 (Noona Neomu Yeppeo) MV",
+    "total_shots": 23,
+    "total_duration_seconds": 206,
+    "provider": "Seedance 2.0",
+    "resolution": "1920x1080",
+    "frame_rate": 24,
+    "narrative_arc": "相遇→甜蜜→裂痕→痛苦→领悟→放下",
+    "color_journey": "暖金(回忆)→蓝灰(当下)→淡金(释怀)"
+  }
+}

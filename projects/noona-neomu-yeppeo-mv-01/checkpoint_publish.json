@@ -1,0 +1,64 @@
+{
+  "version": "1.0",
+  "project_id": "noona-neomu-yeppeo-mv-01",
+  "pipeline_type": "music-video",
+  "stage": "publish",
+  "status": "completed",
+  "timestamp": "2026-07-30T09:13:23.317219+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "publish_log": {
+      "version": "1.0",
+      "entries": [
+        {
+          "platform": "local_export",
+          "status": "exported",
+          "timestamp": "2026-07-30T17:00:00Z",
+          "export_path": "E:\\zsj\\code\\PythonProject\\OpenMontage-main\\projects\\noona-neomu-yeppeo-mv-01\\renders\\noona_yeppeo_mv_final.mp4",
+          "metadata_used": {
+            "title": "\ub204\ub09c \ub108\ubb34 \uc608\ubed0 MV - SHINee Replay",
+            "description": "AI-generated MV: 23 shots from Seedance 2.0, linear narrative of youthful love",
+            "hashtags": [
+              "SHINee",
+              "Replay",
+              "KPop",
+              "MV",
+              "AIvideo"
+            ]
+          }
+        },
+        {
+          "platform": "local_export",
+          "status": "exported",
+          "timestamp": "2026-07-30T17:00:00Z",
+          "export_path": "E:\\zsj\\code\\PythonProject\\OpenMontage-main\\projects\\noona-neomu-yeppeo-mv-01\\renders\\noona_yeppeo_storyboard.md",
+          "metadata_used": {
+            "title": "MV Storyboard - \ub204\ub09c \ub108\ubb34 \uc608\ubed0"
+          }
+        },
+        {
+          "platform": "local_export",
+          "status": "exported",
+          "timestamp": "2026-07-30T17:00:00Z",
+          "export_path": "E:\\zsj\\code\\PythonProject\\OpenMontage-main\\projects\\noona-neomu-yeppeo-mv-01\\renders\\noona_yeppeo_storyboard.json",
+          "metadata_used": {
+            "title": "MV Storyboard JSON - \ub204\ub09c \ub108\ubb34 \uc608\ubed0"
+          }
+        }
+      ],
+      "metadata": {
+        "project_id": "noona-neomu-yeppeo-mv-01",
+        "song": "\ub204\ub09c \ub108\ubb34 \uc608\ubed0 - SHINee",
+        "duration_seconds": 207,
+        "total_shots": 23,
+        "provider": "\u82f1\u548cSeedance 2.0",
+        "total_cost_usd": 0,
+        "resolution": "1280x720",
+        "subtitles": "ASS karaoke (Korean+English) burned in",
+        "completion_date": "2026-07-30"
+      }
+    }
+  }
+}

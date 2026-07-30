@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "project_id": "noona-neomu-yeppeo-mv-01",
+  "pipeline_type": "music-video",
+  "stage": "idea",
+  "status": "completed",
+  "timestamp": "2026-07-30T08:12:09.506554+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "brief": {
+      "version": "1.0",
+      "title": "\ub204\ub09c \ub108\ubb34 \uc608\ubed0 (Noona Neomu Yeppeo) MV",
+      "hook": "\uadf8\ub140\ub294 \ub108\ubb34 \uc608\ubed0\uc11c \ubaa8\ub4e0 \ub0a8\uc790\uac00 \uac00\ub9cc \uc548 \ub450\uc9c0\ub9cc, \uadf8\ub140\uc758 \ub9c8\uc74c\uc740 \uc774\ubbf8 \ud754\ub4e4\ub9ac\uace0 \uc788\ub2e4.",
+      "key_points": [
+        "\u5c11\u5e74\u6df1\u7231\u5e74\u4e0a\u5973\u6027\ub204\ub098\u65e0\u6cd5\u81ea\u62d4",
+        "\u751c\u871c\u4e4b\u4e0b\u5206\u624b\u9884\u611f\u6084\u7136\u903c\u8fd1",
+        "\u56de\u5fc6\u5982\u5200\u5272\u53cd\u590d\u91cd\u64ad",
+        "\u6700\u7ec8\u9886\u609f\uff1a\u5979\u4e5f\u672a\u66fe\u4f53\u9a8c\u8fc7\u771f\u6b63\u7684\u7231"
+      ],
+      "core_message": "\u9752\u6625\u7684\u5355\u604b\uff1a\u7f8e\u597d\u5374\u4f24\u75db",
+      "tone": "\u4f24\u611f\u6000\u5ff5\uff0c\u5939\u6742\u751c\u871c\u56de\u5fc6\u4e0e\u75db\u82e6\u653e\u624b\uff0c\u6700\u7ec8\u6de1\u6de1\u7684\u91ca\u7136",
+      "style": "\u97e9\u5f0f\u9752\u6625\u53d9\u4e8bMV \u2014 \u300a\u5efa\u7b51\u5b66\u6982\u8bba\u300b\u5f0f\u7535\u5f71\u7f8e\u5b66",
+      "target_audience": "K-Pop\u7231\u597d\u8005\uff0c18-35\u5c81",
+      "target_platform": "youtube",
+      "target_duration_seconds": 205.97,
+      "reference_material": [
+        "projects/noona-neomu-yeppeo-mv-01/idea/song-lyrics.ass"
+      ],
+      "angle_options": [
+        {
+          "name": "\u7ebf\u6027\u53d9\u4e8bMV",
+          "description": "\u6309\u65f6\u95f4\u7ebf\u8bb2\u8ff0\u76f8\u9047\u2192\u751c\u871c\u2192\u88c2\u75d5\u2192\u5206\u624b\u2192\u91ca\u6000"
+        },
+        {
+          "name": "\u788e\u7247\u8bb0\u5fc6MV",
+          "description": "\u610f\u8bc6\u6d41\u624b\u6cd5\u5feb\u901f\u5207\u6362\u56de\u5fc6\u788e\u7247"
+        },
+        {
+          "name": "\u8868\u6f14+\u53d9\u4e8b\u6df7\u5408MV",
+          "description": "\u6f14\u5531\u955c\u5934\u7a7f\u63d2\u5267\u60c5\u7247\u6bb5"
+        }
+      ],
+      "selected_angle": "\u7ebf\u6027\u53d9\u4e8bMV"
+    }
+  }
+}

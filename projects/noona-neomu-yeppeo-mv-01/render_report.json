@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "outputs": [
+    {
+      "path": "E:\\zsj\\code\\PythonProject\\OpenMontage-main\\projects\\noona-neomu-yeppeo-mv-01\\noona_yeppeo_mv_final_subs.mp4",
+      "format": "mp4",
+      "codec": "h264",
+      "audio_codec": "mp3",
+      "resolution": "1280x720",
+      "fps": 24,
+      "duration_seconds": 207,
+      "file_size_bytes": 78500000,
+      "platform_target": "youtube"
+    }
+  ],
+  "render_time_seconds": 180,
+  "warnings": [
+    "FFmpeg version from 2011 lacks AAC encoder and native subtitle filter; used modern imageio-ffmpeg v7.1 for subtitle burn",
+    "Original Seedance 2.0 shots at different resolutions; old ffmpeg concat resulted in 1280x720 output"
+  ],
+  "verification_notes": [
+    "23 AI-generated shots concatenated seamlessly",
+    "Original SHINee Replay audio synced to video timeline",
+    "ASS karaoke subtitles (Korean+English) burned in via libass",
+    "Total duration 207s matches expected ~206s",
+    "Final file size: 74.87 MB"
+  ],
+  "render_grammar": "cinematic-trailer",
+  "slideshow_risk_score": {
+    "average": 2,
+    "verdict": "low risk — adequate camera movement in AI-generated shots"
+  },
+  "metadata": {
+    "project": "누난 너무 예뻐 MV",
+    "song": "SHINee - Replay",
+    "total_ai_shots": 23,
+    "provider": "英和Seedance 2.0",
+    "subtitle": "ASS karaoke (Korean+English)",
+    "composed_at": "2026-07-30"
+  }
+}

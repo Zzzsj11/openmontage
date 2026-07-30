@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "title": "누난 너무 예뻐 (Noona Neomu Yeppeo) — MV",
+  "hook": "그녀는 너무 예뻐서 모든 남자가 가만 안 두지만, 그녀의 마음은 이미 흔들리고 있다.",
+  "key_points": [
+    "少年深爱着年上女性누나，无法摆脱对她的迷恋",
+    "表面甜蜜的愛情下，分手的预感悄然逼近",
+    "回忆如刀割般反复重播，让人逐渐疲惫",
+    "最终领悟：她可能也未曾真正体验过爱"
+  ],
+  "core_message": "青春的单恋：美好却伤痛，即使知道结局，仍飞蛾扑火。",
+  "tone": "伤感怀念，夹杂甜蜜回忆与痛苦放手，最终淡淡的释然",
+  "style": "韩式青春叙事MV — 类似《建筑学概论》电影美学",
+  "target_audience": "K-Pop爱好者，18-35岁，喜欢韩式抒情音乐和青春故事",
+  "target_platform": "youtube",
+  "target_duration_seconds": 205.97,
+  "reference_material": [
+    "projects/noona-neomu-yeppeo-mv-01/idea/song-lyrics.ass"
+  ],
+  "angle_options": [
+    {
+      "name": "线性叙事MV",
+      "description": "按时间线讲述相遇→甜蜜→裂痕→分手→释怀，完整叙事弧"
+    },
+    {
+      "name": "碎片记忆MV",
+      "description": "意识流手法，快速切换回忆碎片，突出情感冲击而非剧情线"
+    },
+    {
+      "name": "表演+叙事混合MV",
+      "description": "男主演唱镜头穿插剧情片段，经典K-Pop MV结构"
+    }
+  ],
+  "selected_angle": "线性叙事MV"
+}

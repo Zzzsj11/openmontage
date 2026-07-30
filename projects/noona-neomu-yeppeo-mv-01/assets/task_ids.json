@@ -1,0 +1,140 @@
+{
+  "2": {
+    "task_id": "cgt-20260730163754-mmvck",
+    "shot_num": 2,
+    "name": "\u7a97\u8fb9\u5c11\u5e74",
+    "duration": 7
+  },
+  "3": {
+    "task_id": "cgt-20260730163755-p627d",
+    "shot_num": 3,
+    "name": "\u6797\u836b\u9053\u521d\u89c1",
+    "duration": 9
+  },
+  "1": {
+    "task_id": "cgt-20260730164406-zkmpg",
+    "shot_num": 1,
+    "name": "\u7a7a\u623f\u6668\u5149",
+    "duration": 7
+  },
+  "4": {
+    "task_id": "cgt-20260730164407-plspc",
+    "shot_num": 4,
+    "name": "\u5929\u53f0\u72ec\u8bed",
+    "duration": 9
+  },
+  "5": {
+    "task_id": "cgt-20260730164408-fvsxh",
+    "shot_num": 5,
+    "name": "\u5496\u5561\u9986\u8ddd\u79bb",
+    "duration": 12
+  },
+  "6": {
+    "task_id": "cgt-20260730164410-8vs22",
+    "shot_num": 6,
+    "name": "\u6c49\u6c5f\u4f59\u6656",
+    "duration": 6
+  },
+  "7": {
+    "task_id": "cgt-20260730164411-vgrm2",
+    "shot_num": 7,
+    "name": "\u60ca\u8273\u56de\u7738",
+    "duration": 5
+  },
+  "8": {
+    "task_id": "cgt-20260730164412-lkr76",
+    "shot_num": 8,
+    "name": "\u7167\u7247\u51dd\u671b",
+    "duration": 8
+  },
+  "9": {
+    "task_id": "cgt-20260730164414-wxmps",
+    "shot_num": 9,
+    "name": "\u8bb0\u5fc6\u788e\u7247",
+    "duration": 8
+  },
+  "10": {
+    "task_id": "cgt-20260730164415-lfbh8",
+    "shot_num": 10,
+    "name": "\u6e38\u4e50\u573a\u7b11\u58f0",
+    "duration": 9
+  },
+  "11": {
+    "task_id": "cgt-20260730164416-w99ln",
+    "shot_num": 11,
+    "name": "\u96e8\u8857\u72ec\u884c",
+    "duration": 10
+  },
+  "12": {
+    "task_id": "cgt-20260730164417-gbldk",
+    "shot_num": 12,
+    "name": "\u4e24\u4e2a\u4e16\u754c",
+    "duration": 12
+  },
+  "13": {
+    "task_id": "cgt-20260730164419-s2wct",
+    "shot_num": 13,
+    "name": "\u5341\u5b57\u8def\u53e3",
+    "duration": 8
+  },
+  "14": {
+    "task_id": "cgt-20260730164420-jwktk",
+    "shot_num": 14,
+    "name": "\u6a31\u82b1\u8bc0\u522b",
+    "duration": 5
+  },
+  "15": {
+    "task_id": "cgt-20260730164421-rzzm6",
+    "shot_num": 15,
+    "name": "\u5faa\u73af\u8ff7\u5c40",
+    "duration": 8
+  },
+  "16": {
+    "task_id": "cgt-20260730164422-jd4bm",
+    "shot_num": 16,
+    "name": "\u8737\u7f29\u7597\u4f24",
+    "duration": 6
+  },
+  "17": {
+    "task_id": "cgt-20260730164424-bq9zb",
+    "shot_num": 17,
+    "name": "\u7a97\u524d\u72ec\u5f71",
+    "duration": 11
+  },
+  "18": {
+    "task_id": "cgt-20260730164425-rm4ml",
+    "shot_num": 18,
+    "name": "\u8857\u7684\u4e24\u7aef",
+    "duration": 8
+  },
+  "19": {
+    "task_id": "cgt-20260730164426-lcxfx",
+    "shot_num": 19,
+    "name": "\u6700\u540e\u4e00\u773c",
+    "duration": 7
+  },
+  "20": {
+    "task_id": "cgt-20260730164427-v7xqq",
+    "shot_num": 20,
+    "name": "\u53f6\u843d\u5f52\u6839",
+    "duration": 12
+  },
+  "21": {
+    "task_id": "cgt-20260730164429-4q4mt",
+    "shot_num": 21,
+    "name": "\u591c\u8f66\u6d41\u5149",
+    "duration": 11
+  },
+  "22": {
+    "task_id": "cgt-20260730164430-vkjh7",
+    "shot_num": 22,
+    "name": "\u5e7b\u68a6\u6b8b\u5f71",
+    "duration": 13
+  },
+  "23": {
+    "task_id": "cgt-20260730164431-gkxcg",
+    "shot_num": 23,
+    "name": "\u544a\u522b\u4e0e\u524d\u884c",
+    "duration": 15
+  }
+}

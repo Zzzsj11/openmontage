@@ -1,0 +1,193 @@
+{
+  "version": "1.0",
+  "project_id": "noona-neomu-yeppeo-mv-01",
+  "pipeline_type": "music-video",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-07-30T08:18:25.964694+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "style_playbook": "\u97e9\u5f0f\u9752\u6625MV_\u53d9\u4e8b\u6027\u5355\u604b",
+      "scenes": [
+        {
+          "id": "shot_01",
+          "type": "broll",
+          "description": "\u6e05\u6668\u7a7a\u623f\u95f4\uff0c\u767d\u8272\u7a97\u5e18\u98d8\u52a8\uff0c\u9633\u5149\u6d12\u5165\uff0c\u7b14\u8bb0\u672c\u4e0a\u5199\u7740Noona",
+          "start_seconds": 0,
+          "end_seconds": 7
+        },
+        {
+          "id": "shot_02",
+          "type": "character_scene",
+          "description": "\u5c11\u5e74\u72ec\u5750\u7a97\u8fb9\u6668\u5149\u4e2d\uff0c\u51dd\u89c6\u8fdc\u65b9\u82e6\u6da9\u5fae\u7b11",
+          "start_seconds": 7,
+          "end_seconds": 14
+        },
+        {
+          "id": "shot_03",
+          "type": "character_scene",
+          "description": "\u79cb\u65e5\u6821\u56ed\u6797\u836b\u9053\uff0c\u957f\u53d1\u5973\u4e3b\u8d70\u5728\u91d1\u8272\u843d\u53f6\u4e0a\uff0c\u8def\u4eba\u56de\u9996\uff0c\u5c11\u5e74\u8fdc\u8fdc\u6ce8\u89c6",
+          "start_seconds": 14,
+          "end_seconds": 23
+        },
+        {
+          "id": "shot_04",
+          "type": "character_scene",
+          "description": "\u5b66\u6821\u5929\u53f0\u66ae\u8272\u4e2d\uff0c\u5c11\u5e74\u4f4e\u5934\u81ea\u8bed\uff0c\u98ce\u5439\u52a8\u8863\u89d2",
+          "start_seconds": 23,
+          "end_seconds": 32
+        },
+        {
+          "id": "shot_05",
+          "type": "character_scene",
+          "description": "\u5496\u5561\u9986\u4e24\u4eba\u76f8\u5bf9\u800c\u5750\uff0c\u5973\u5b50\u773c\u795e\u95ea\u8eb2\u7b11\u5f97\u52c9\u5f3a\uff0c\u5c11\u5e74\u4e0d\u5b89\u76f4\u89c6",
+          "start_seconds": 32,
+          "end_seconds": 44
+        },
+        {
+          "id": "shot_06",
+          "type": "character_scene",
+          "description": "\u6c49\u6c5f\u8fb9\u5915\u9633\uff0c\u5c11\u5e74\u72ec\u81ea\u9762\u5bf9\u6c5f\u9762\uff0c\u5929\u7a7a\u6a59\u7d2b\u6c5f\u6c34\u5012\u6620",
+          "start_seconds": 44,
+          "end_seconds": 50
+        },
+        {
+          "id": "shot_07",
+          "type": "character_scene",
+          "description": "\u6a31\u82b1\u6811\u4e0b\u5973\u5b50\u56de\u7738\u4e00\u7b11\uff0c\u82b1\u74e3\u7eb7\u98de\uff0c\u60ca\u8273\u5fc3\u52a8",
+          "start_seconds": 50,
+          "end_seconds": 55
+        },
+        {
+          "id": "shot_08",
+          "type": "character_scene",
+          "description": "\u660f\u6697\u623f\u95f4\u5c11\u5e74\u770b\u624b\u673a\u91cc\u5979\u7684\u7167\u7247\uff0c\u773c\u795e\u4ece\u8ff7\u604b\u53d8\u75b2\u60eb",
+          "start_seconds": 55,
+          "end_seconds": 63
+        },
+        {
+          "id": "shot_09",
+          "type": "transition",
+          "description": "\u8499\u592a\u5947\u788e\u7247\uff1a\u5149\u5f71/\u80cc\u5f71/\u6307\u5c16\u89e6\u78b0\u5206\u79bb/\u51b7\u5496\u5561/\u82b1\u74e3\u98d8\u6563",
+          "start_seconds": 63,
+          "end_seconds": 71
+        },
+        {
+          "id": "shot_10",
+          "type": "character_scene",
+          "description": "\u6e38\u4e50\u573a\u591c\u665a\u6469\u5929\u8f6e\u706f\u5149\u95ea\u70c1\uff0c\u5973\u5b50\u62c9\u7740\u5c11\u5e74\u624b\u5f00\u5fc3\u7b11",
+          "start_seconds": 71,
+          "end_seconds": 80
+        },
+        {
+          "id": "shot_11",
+          "type": "character_scene",
+          "description": "\u96e8\u591c\u7a7a\u8361\u8857\u9053\uff0c\u5c11\u5e74\u72ec\u81ea\u8d70\u5728\u8def\u706f\u4e0b\uff0c\u96e8\u6c34\u6cea\u6c34\u5206\u4e0d\u6e05",
+          "start_seconds": 80,
+          "end_seconds": 90
+        },
+        {
+          "id": "shot_12",
+          "type": "character_scene",
+          "description": "\u5c0f\u9152\u5427\u4e2d\u5973\u5b50\u4e0e\u670b\u53cb\u8c08\u7b11\uff0c\u50cf\u5bf9\u5f1f\u5f1f\u822c\u62cd\u5c11\u5e74\u7684\u80a9\uff0c\u4ed6\u773c\u795e\u9eef\u6de1",
+          "start_seconds": 90,
+          "end_seconds": 102
+        },
+        {
+          "id": "shot_13",
+          "type": "character_scene",
+          "description": "\u7e41\u5fd9\u5341\u5b57\u8def\u53e3\uff0c\u5c11\u5e74\u9759\u6b62\u5728\u8f66\u6d41\u4eba\u6f6e\u4e2d\uff0c\u5468\u56f4\u4e00\u5207\u6d41\u52a8\u6a21\u7cca",
+          "start_seconds": 102,
+          "end_seconds": 110
+        },
+        {
+          "id": "shot_14",
+          "type": "character_scene",
+          "description": "\u6a31\u82b1\u6811\u4e0b\u6700\u540e\u7ea6\u4f1a\uff0c\u82b1\u74e3\u7eb7\u98de\u5982\u68a6\uff0c\u5973\u5b50\u5fae\u7b11\u5c11\u5e74\u60b2\u4f24\u6ce8\u89c6",
+          "start_seconds": 110,
+          "end_seconds": 115
+        },
+        {
+          "id": "shot_15",
+          "type": "transition",
+          "description": "\u5feb\u901f\u8499\u592a\u5947\uff1a\u4e89\u5435/\u6454\u95e8/\u8e31\u6b65/\u8e72\u5730/\u548c\u89e3/\u53c8\u4e89\u5435\u7684\u5faa\u73af",
+          "start_seconds": 115,
+          "end_seconds": 123
+        },
+        {
+          "id": "shot_16",
+          "type": "character_scene",
+          "description": "\u5c11\u5e74\u8737\u7f29\u5e8a\u4e0a\u5982\u80ce\u513f\uff0c\u8eab\u4f53\u5fae\u98a4\u65e0\u58f0\u54ed\u6ce3\u540e\u6e10\u6e10\u5e73\u9759",
+          "start_seconds": 123,
+          "end_seconds": 129
+        },
+        {
+          "id": "shot_17",
+          "type": "character_scene",
+          "description": "\u5973\u5b50\u72ec\u81ea\u5728\u96e8\u7a97\u524d\u7ad9\u7acb\uff0c\u624b\u8d34\u73bb\u7483\u8868\u60c5\u7a7a\u6d1e\u5b64\u72ec",
+          "start_seconds": 129,
+          "end_seconds": 140
+        },
+        {
+          "id": "shot_18",
+          "type": "character_scene",
+          "description": "\u8f66\u6d41\u8857\u9053\u4e24\u7aef\u9694\u8857\u76f8\u671b\uff0c\u8f66\u8f86\u5ddd\u6d41\u5f62\u6210\u89c6\u89c9\u9e3f\u6c9f",
+          "start_seconds": 140,
+          "end_seconds": 148
+        },
+        {
+          "id": "shot_19",
+          "type": "character_scene",
+          "description": "\u5973\u5b50\u9762\u5bb9\u5927\u7279\u5199\uff0c\u9633\u5149\u4e2d\u76ae\u80a4\u900f\u4eae\u773c\u4e2d\u5e26\u6b49\u610f\uff0c\u6700\u540e\u7684\u51dd\u671b",
+          "start_seconds": 148,
+          "end_seconds": 155
+        },
+        {
+          "id": "shot_20",
+          "type": "character_scene",
+          "description": "\u51ac\u5b63\u6797\u836b\u9053\u6811\u679d\u5149\u79c3\uff0c\u5c11\u5e74\u7ad9\u5728\u539f\u5730\u95ed\u773c\u518d\u7741\u773c\uff0c\u5634\u89d2\u91ca\u7136\u5fae\u626c",
+          "start_seconds": 155,
+          "end_seconds": 167
+        },
+        {
+          "id": "shot_21",
+          "type": "character_scene",
+          "description": "\u591c\u73ed\u516c\u8f66\u4e0a\u5c11\u5e74\u9760\u7a97\uff0c\u57ce\u5e02\u706f\u5149\u6d41\u8fc7\u4ed6\u6620\u5728\u73bb\u7483\u4e0a\u7684\u8138\u5e9e",
+          "start_seconds": 167,
+          "end_seconds": 178
+        },
+        {
+          "id": "shot_22",
+          "type": "character_scene",
+          "description": "\u68a6\u5883\u4e2d\u5973\u5b50\u5728\u6a31\u82b1\u4e0b\u56de\u7738\u5fae\u7b11\uff0c\u8eab\u5f71\u5982\u96fe\u6d88\u6563\uff0c\u5c11\u5e74\u53ea\u63e1\u4f4f\u4e00\u7247\u82b1\u74e3",
+          "start_seconds": 178,
+          "end_seconds": 191
+        },
+        {
+          "id": "shot_23",
+          "type": "character_scene",
+          "description": "\u5c11\u5e74\u5408\u4e0a\u7b14\u8bb0\u672c\u76d6\u4e0aNoona\u5b57\u6837\uff0c\u63a8\u95e8\u8d70\u5165\u9633\u5149\uff0c\u955c\u5934\u7559\u5728\u7b14\u8bb0\u672c\u4e0a",
+          "start_seconds": 191,
+          "end_seconds": 206
+        }
+      ],
+      "metadata": {
+        "project_title": "\ub204\ub09c \ub108\ubb34 \uc608\ubed0 MV",
+        "total_shots": 23,
+        "total_duration_seconds": 206,
+        "provider": "Seedance 2.0",
+        "resolution": "1920x1080",
+        "frame_rate": 24,
+        "narrative_arc": "\u76f8\u9047\u2192\u751c\u871c\u2192\u88c2\u75d5\u2192\u75db\u82e6\u2192\u9886\u609f\u2192\u653e\u4e0b",
+        "color_journey": "\u6696\u91d1(\u56de\u5fc6)\u2192\u84dd\u7070(\u5f53\u4e0b)\u2192\u6de1\u91d1(\u91ca\u6000)"
+      }
+    },
+    "scene_plan_json": "projects/noona-neomu-yeppeo-mv-01/scene_plan.json",
+    "storyboard_json": "projects/noona-neomu-yeppeo-mv-01/storyboard.json",
+    "storyboard_markdown": "projects/noona-neomu-yeppeo-mv-01/storyboard.md"
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "version": "1.0",
+  "project_id": "noona-neomu-yeppeo-mv-01",
+  "pipeline_type": "music-video",
+  "stage": "proposal",
+  "status": "awaiting_human",
+  "timestamp": "2026-07-30T08:13:25.131399+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "proposal_packet": {
+      "version": "1.0",
+      "concept_options": [
+        {
+          "id": "c1",
+          "title": "\u7ebf\u6027\u53d9\u4e8bMV \u2014 \u9752\u6625\u5355\u604b\u306e\u65f6\u5149\u65c5\u884c",
+          "hook": "\u5979\u592a\u7f8e\u4e86\uff0c\u4f46\u4ed6\u77e5\u9053\u7ed3\u5c40\u6b63\u5728\u903c\u8fd1\u3002",
+          "narrative_structure": "story",
+          "visual_approach": "\u97e9\u5f0f\u9752\u6625\u7535\u5f71\u611f\uff0c\u6696\u91d1\u2192\u84dd\u7070\u9012\u8fdb",
+          "target_audience": "K-Pop\u7231\u597d\u8005\uff0c18-35\u5c81",
+          "target_platform": "youtube",
+          "target_duration_seconds": 205.97,
+          "key_points": [
+            "\u5c11\u5e74\u6df1\u7231\u5e74\u4e0a\u5973\u6027\ub204\ub098\u65e0\u6cd5\u81ea\u62d4",
+            "\u751c\u871c\u4e4b\u4e0b\u5206\u624b\u9884\u611f\u6084\u7136\u903c\u8fd1",
+            "\u56de\u5fc6\u5982\u5200\u5272\u822c\u53cd\u590d\u91cd\u64ad",
+            "\u6700\u7ec8\u9886\u609f\u653e\u4e0b\u7684\u91ca\u7136"
+          ],
+          "core_message": "\u9752\u6625\u7684\u5355\u604b\uff1a\u7f8e\u597d\u5374\u4f24\u75db\uff0c\u98de\u86fe\u6251\u706b\u822c\u7684\u7231\u60c5",
+          "cta": "\u559c\u6b22\u5c31\u70b9\u4e2a\u8d5e\u5427",
+          "tone": "\u4f24\u611f\u6000\u5ff5\uff0c\u63ba\u6742\u751c\u871c\u56de\u5fc6\u4e0e\u75db\u82e6\u653e\u624b",
+          "grounded_in": [
+            "ASS\u6b4c\u8bcd\u5206\u6790",
+            "\u97e9\u56fd\u9752\u6625\u7535\u5f71\u7f8e\u5b66"
+          ],
+          "why_this_works": "\u6b4c\u66f2\u672c\u8eab\u662f\u7ecf\u5178K-Pop\u6292\u60c5\u6b4c\uff0c\u7ebf\u6027\u53d9\u4e8b\u80fd\u8ba9\u89c2\u4f17\u4ea7\u751f\u5171\u9e23"
+        },
+        {
+          "id": "c2",
+          "title": "\u788e\u7247\u8bb0\u5fc6MV \u2014 \u610f\u8bc6\u6d41\u60c5\u611f\u62fc\u56fe",
+          "hook": "\u90a3\u4e9b\u788e\u7247\uff0c\u62fc\u6210\u5b8c\u6574\u7684\u4f60\u3002",
+          "narrative_structure": "story",
+          "visual_approach": "\u788e\u7247\u5316\u53e0\u5316\uff0c\u610f\u8bc6\u6d41\u8f6c\u573a\uff0c\u8272\u5f69\u7206\u70b8",
+          "target_audience": "\u827a\u672f\u7535\u5f71\u7231\u597d\u8005",
+          "target_platform": "youtube",
+          "target_duration_seconds": 180,
+          "key_points": [
+            "\u5feb\u901f\u5207\u6362\u60c5\u611f\u788e\u7247",
+            "\u4e0d\u6309\u65f6\u95f4\u7ebf\uff0c\u6309\u60c5\u7eea\u7ebf",
+            "\u7a81\u51fa\u89c6\u89c9\u51b2\u51fb"
+          ],
+          "core_message": "\u8bb0\u5fc6\u662f\u788e\u7247\uff0c\u7231\u662f\u62fc\u56fe",
+          "cta": "\u5173\u6ce8\u770b\u66f4\u591a",
+          "tone": "\u68a6\u5e7b\u3001\u610f\u8bc6\u6d41\u3001\u60c5\u7eea\u5316",
+          "grounded_in": [
+            "\u6b4c\u8bcd\u4e2d\u7684replay/\u91cd\u590d\u4e3b\u9898"
+          ],
+          "why_this_works": "\u6b4c\u8bcd\u672c\u8eab\u6709replay/make up/break up\u7b49\u5faa\u73af\u610f\u8c61"
+        },
+        {
+          "id": "c3",
+          "title": "\u8868\u6f14+\u53d9\u4e8b\u6df7\u5408MV",
+          "hook": "\u5531\u7ed9\u4f60\u542c\uff0c\u6f14\u7ed9\u4f60\u770b\u3002",
+          "narrative_structure": "story",
+          "visual_approach": "\u7537\u4e3b\u6f14\u5531\u955c\u5934+\u5267\u60c5\u7247\u6bb5\u4ea4\u66ff",
+          "target_audience": "\u4f20\u7edfK-Pop MV\u89c2\u4f17",
+          "target_platform": "youtube",
+          "target_duration_seconds": 205.97,
+          "key_points": [
+            "\u7537\u4e3b\u9762\u5bf9\u955c\u5934\u6f14\u5531",
+            "\u5267\u60c5\u7247\u6bb5\u7a7f\u63d2",
+            "\u7ecf\u5178MV\u7ed3\u6784"
+          ],
+          "core_message": "\u8fd9\u9996\u6b4c\uff0c\u5531\u7684\u5c31\u662f\u6211\u4eec",
+          "cta": "\u8ba2\u9605\u9891\u9053",
+          "tone": "\u6df1\u60c5\u771f\u631a",
+          "grounded_in": [
+            "K-Pop MV\u884c\u4e1a\u6807\u51c6"
+          ],
+          "why_this_works": "\u8fd9\u662f\u6700\u7ecf\u5178\u7684K-Pop MV\u7ed3\u6784\uff0c\u53d7\u4f17\u63a5\u53d7\u5ea6\u6700\u9ad8"
+        }
+      ],
+      "selected_concept": {
+        "concept_id": "c1",
+        "rationale": "\u7528\u6237\u786e\u8ba4\u5b8c\u6574MV\uff0c\u7ebf\u6027\u53d9\u4e8b\u6700\u80fd\u4f20\u9012\u6b4c\u8bcd\u7684\u60c5\u611f\u5f27\u7ebf\u3002\u6b4c\u66f2\u672c\u8eab\u6709\u660e\u786e\u7684\u6545\u4e8b\u8109\u7edc\uff08\u76f8\u9047\u2192\u751c\u871c\u2192\u88c2\u75d5\u2192\u653e\u624b\uff09\uff0c\u7ebf\u6027\u53d9\u4e8b\u6700\u5339\u914d\u3002",
+        "modifications": []
+      },
+      "production_plan": {
+        "pipeline": "music-video",
+        "stages": [
+          {
+            "stage": "idea",
+            "tools": [
+              {
+                "tool_name": "ass_parser",
+                "role": "\u89e3\u6790ASS\u6b4c\u8bcd\u6587\u4ef6",
+                "available": true
+              }
+            ],
+            "approach": "\u89e3\u6790ASS\u6587\u4ef6\uff0c\u5206\u6790\u6b4c\u66f2\u7ed3\u6784\u548c\u6b4c\u8bcd\u60c5\u611f"
+          },
+          {
+            "stage": "proposal",
+            "tools": [
+              {
+                "tool_name": "storyboard_generator",
+                "role": "\u751f\u6210\u5206\u955c\u63d0\u6848",
+                "available": true
+              }
+            ],
+            "approach": "\u786e\u8ba4\u53d9\u4e8b\u65b9\u5411/\u89d2\u8272/\u6280\u672f\u65b9\u6848"
+          },
+          {
+            "stage": "storyboard",
+            "tools": [
+              {
+                "tool_name": "mv_storyboard_gen",
+                "role": "\u751f\u6210MV\u8be6\u7ec6\u5206\u955c",
+                "available": true
+              }
+            ],
+            "approach": "\u4eceASS\u65f6\u95f4\u8f74\u751f\u621026\u4e2aShot\u7684\u5b8c\u6574\u5206\u955c"
+          },
+          {
+            "stage": "asset",
+            "tools": [
+              {
+                "tool_name": "seedance_2_0",
+                "role": "AI\u89c6\u9891\u751f\u621026\u4e2a\u573a\u666f",
+                "provider": "Seedance 2.0",
+                "available": true,
+                "estimated_cost_usd": 0,
+                "why_this_provider": "\u7528\u6237\u6307\u5b9aSeedance 2.0\uff0c\u7535\u5f71\u7ea7\u753b\u8d28\u6700\u9002\u5408\u6292\u60c5MV"
+              },
+              {
+                "tool_name": "yt-dlp",
+                "role": "\u4e0b\u8f7d\u539f\u66f2\u97f3\u9891",
+                "available": true,
+                "estimated_cost_usd": 0
+              }
+            ],
+            "approach": "\u4f7f\u7528Seedance 2.0\u9010\u4e2a\u751f\u6210\u89c6\u9891\u7247\u6bb5\uff0c\u97f3\u9891\u4f7f\u7528\u4e0b\u8f7d\u539f\u66f2",
+            "fallback_if_unavailable": "\u65e0\u4ed8\u8d39Seedance\u2192\u6539\u7528Kling\u514d\u8d39\u989d\u5ea6"
+          },
+          {
+            "stage": "edit",
+            "tools": [
+              {
+                "tool_name": "ffmpeg",
+                "role": "\u526a\u8f91\u5408\u6210",
+                "available": true
+              }
+            ],
+            "approach": "\u6309\u65f6\u95f4\u8f74\u62fc\u63a5\u89c6\u9891\u7247\u6bb5\uff0c\u540c\u6b65\u97f3\u9891"
+          },
+          {
+            "stage": "compose",
+            "tools": [
+              {
+                "tool_name": "ffmpeg",
+                "role": "\u5b57\u5e55\u5408\u6210+\u6210\u54c1\u8f93\u51fa",
+                "available": true,
+                "estimated_cost_usd": 0
+              }
+            ],
+            "approach": "\u786c\u7f16\u7801ASS\u5b57\u5e55\uff0c\u8f93\u51fa\u6700\u7ec8MP4"
+          },
+          {
+            "stage": "publish",
+            "tools": [
+              {
+                "tool_name": "ffmpeg",
+                "role": "\u6700\u7ec8\u7f16\u7801\u4f18\u5316",
+                "available": true
+              }
+            ],
+            "approach": "\u8f93\u51faH.264\u7f16\u7801\u7684\u6700\u7ec8MV"
+          }
+        ],
+        "render_runtime": "ffmpeg",
+        "renderer_family": "cinematic-trailer",
+        "composition_mode": "atelier",
+        "art_direction": "projects/noona-neomu-yeppeo-mv-01/art-direction.md",
+        "delivery_promise": {
+          "promise_type": "hybrid",
+          "motion_required": true,
+          "source_required": false,
+          "tone_mode": "cinematic",
+          "quality_floor": "broadcast",
+          "approved_fallback": null
+        },
+        "taste_profile": {
+          "design_read": "\u97e9\u5f0f\u9752\u6625\u53d9\u4e8b\u7535\u5f71\u7f8e\u5b66\uff0c\u300a\u5efa\u7b51\u5b66\u6982\u8bba\u300b\u5f0f\u6e29\u67d4\u8d28\u611f",
+          "visual_variance": 6,
+          "motion_intensity": 4,
+          "information_density": 3,
+          "palette_discipline": "\u6696\u91d1/\u7425\u73c0(\u56de\u5fc6)\u2192\u84dd\u7070/\u51b7\u8272(\u5f53\u4e0b)\u2192\u6de1\u91d1(\u91ca\u6000)"
+        },
+        "music_source": {
+          "source_type": "bring_your_own",
+          "track_path": "projects/noona-neomu-yeppeo-mv-01/audio/original_song.m4a",
+          "provider": "SHINee/YouTube",
+          "mood_direction": "\u6292\u60c5\u4f24\u611f",
+          "estimated_cost_usd": 0
+        }
+      },
+      "cost_estimate": {
+        "total_estimated_usd": 0,
+        "line_items": [
+          {
+            "tool": "yt-dlp",
+            "operation": "\u4e0b\u8f7d\u539f\u66f2\u97f3\u9891",
+            "quantity": 1,
+            "estimated_usd": 0,
+            "notes": "\u514d\u8d39\u4e0b\u8f7d"
+          }
+        ],
+        "budget_verdict": "no_budget_set"
+      },
+      "approval": {
+        "status": "pending"
+      }
+    }
+  }
+}

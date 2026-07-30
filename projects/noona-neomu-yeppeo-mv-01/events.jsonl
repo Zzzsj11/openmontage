@@ -1,0 +1,2 @@
+{"ts": "2026-07-30T08:19:46.834408+00:00", "tool": "yinghe_video", "event": "start", "output_path": "projects/noona-neomu-yeppeo-mv-01/assets/shot_01_test.mp4"}
+{"ts": "2026-07-30T08:19:47.176573+00:00", "tool": "yinghe_video", "event": "finish", "output_path": "projects/noona-neomu-yeppeo-mv-01/assets/shot_01_test.mp4", "success": false, "cost_usd": 0.0, "duration_s": 0.34}

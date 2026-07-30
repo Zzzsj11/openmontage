@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "deliverables": [
+    {
+      "file_name": "noona_yeppeo_mv_final.mp4",
+      "file_path": "E:\\zsj\\code\\PythonProject\\OpenMontage-main\\projects\\noona-neomu-yeppeo-mv-01\\renders\\noona_yeppeo_mv_final.mp4",
+      "file_size_bytes": 78511542,
+      "checksum": "8a6cd2434b8a6de5fcc43c8cc8907b10daf432fe784b2ace9a397f69f9a761a2",
+      "checksum_algorithm": "sha256",
+      "description": "Final MV: 누난 너무 예뻐 (Noona Neomu Yeppeo) - 23 shot AI music video"
+    },
+    {
+      "file_name": "noona_yeppeo_storyboard.md",
+      "file_path": "E:\\zsj\\code\\PythonProject\\OpenMontage-main\\projects\\noona-neomu-yeppeo-mv-01\\renders\\noona_yeppeo_storyboard.md",
+      "description": "Human-readable storyboard with scene descriptions, camera directions, and Seedance prompts"
+    },
+    {
+      "file_name": "noona_yeppeo_storyboard.json",
+      "file_path": "E:\\zsj\\code\\PythonProject\\OpenMontage-main\\projects\\noona-neomu-yeppeo-mv-01\\renders\\noona_yeppeo_storyboard.json",
+      "description": "Machine-readable storyboard JSON with all 23 shot details and timestamps"
+    }
+  ],
+  "metadata": {
+    "project_id": "noona-neomu-yeppeo-mv-01",
+    "song": "누난 너무 예뻐 (Noona Neomu Yeppeo) - SHINee",
+    "artist": "SHINee",
+    "duration_seconds": 207,
+    "narrative_style": "linear叙事青春MV",
+    "total_shots": 23,
+    "provider": "英和Seedance 2.0 (doubao-seedance-2.0)",
+    "total_cost_usd": 0,
+    "generation_date": "2026-07-30",
+    "resolution": "1280x720",
+    "frame_rate": 24,
+    "subtitles": "ASS karaoke (Korean+English) burned in",
+    "composition_tool": "ffmpeg + imageio-ffmpeg v7.1",
+    "pipeline": "music-video"
+  }
+}

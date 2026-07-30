@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "project_id": "noona-neomu-yeppeo-mv-01",
+  "pipeline_type": "music-video",
+  "stage": "compose",
+  "status": "completed",
+  "timestamp": "2026-07-30T09:12:58.338063+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "render_report": {
+      "version": "1.0",
+      "outputs": [
+        {
+          "path": "E:\\zsj\\code\\PythonProject\\OpenMontage-main\\projects\\noona-neomu-yeppeo-mv-01\\noona_yeppeo_mv_final_subs.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "mp3",
+          "resolution": "1280x720",
+          "fps": 24,
+          "duration_seconds": 207,
+          "file_size_bytes": 78500000,
+          "platform_target": "youtube"
+        }
+      ],
+      "render_time_seconds": 180,
+      "warnings": [
+        "FFmpeg version from 2011 lacks AAC encoder and native subtitle filter; used modern imageio-ffmpeg v7.1 for subtitle burn",
+        "Original Seedance 2.0 shots at different resolutions; old ffmpeg concat resulted in 1280x720 output"
+      ],
+      "verification_notes": [
+        "23 AI-generated shots concatenated seamlessly",
+        "Original SHINee Replay audio synced to video timeline",
+        "ASS karaoke subtitles (Korean+English) burned in via libass",
+        "Total duration 207s matches expected ~206s",
+        "Final file size: 74.87 MB"
+      ],
+      "render_grammar": "cinematic-trailer",
+      "slideshow_risk_score": {
+        "average": 2,
+        "verdict": "low risk \u2014 adequate camera movement in AI-generated shots"
+      },
+      "metadata": {
+        "project": "\ub204\ub09c \ub108\ubb34 \uc608\ubed0 MV",
+        "song": "SHINee - Replay",
+        "total_ai_shots": 23,
+        "provider": "\u82f1\u548cSeedance 2.0",
+        "subtitle": "ASS karaoke (Korean+English)",
+        "composed_at": "2026-07-30"
+      }
+    }
+  }
+}

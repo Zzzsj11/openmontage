@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "cuts": [
+    {"id": "shot_01", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_01.mp4", "in_seconds": 0, "out_seconds": 7, "transition_in": "dissolve", "transition_out": "dissolve", "transition_duration": 0.5, "reason": "INTRO: 空房晨光"},
+    {"id": "shot_02", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_02.mp4", "in_seconds": 0, "out_seconds": 7, "transition_in": "dissolve", "transition_out": "dissolve", "transition_duration": 0.5, "reason": "INTRO: 窗边少年"},
+    {"id": "shot_03", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_03.mp4", "in_seconds": 0, "out_seconds": 9, "transition_in": "dissolve", "transition_out": "dissolve", "transition_duration": 0.5, "reason": "VERSE_1: 林荫道初见"},
+    {"id": "shot_04", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_04.mp4", "in_seconds": 0, "out_seconds": 9, "transition_in": "cut", "transition_out": "cut", "reason": "VERSE_1: 天台独语"},
+    {"id": "shot_05", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_05.mp4", "in_seconds": 0, "out_seconds": 12, "transition_in": "cut", "transition_out": "cut", "reason": "PRE_CHORUS_1: 咖啡馆距离"},
+    {"id": "shot_06", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_06.mp4", "in_seconds": 0, "out_seconds": 6, "transition_in": "cut", "transition_out": "cut", "reason": "CHORUS_1: 汉江余晖"},
+    {"id": "shot_07", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_07.mp4", "in_seconds": 0, "out_seconds": 5, "transition_in": "dissolve", "transition_out": "dissolve", "transition_duration": 0.5, "reason": "CHORUS_1: 惊艳回眸"},
+    {"id": "shot_08", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_08.mp4", "in_seconds": 0, "out_seconds": 8, "transition_in": "cut", "transition_out": "cut", "reason": "POST_CHORUS_1: 照片凝望"},
+    {"id": "shot_09", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_09.mp4", "in_seconds": 0, "out_seconds": 8, "transition_in": "flash_white", "transition_out": "flash_white", "transition_duration": 0.3, "reason": "POST_CHORUS_1: 记忆碎片"},
+    {"id": "shot_10", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_10.mp4", "in_seconds": 0, "out_seconds": 9, "transition_in": "dissolve", "transition_out": "dissolve", "transition_duration": 0.5, "reason": "VERSE_2: 游乐场笑声"},
+    {"id": "shot_11", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_11.mp4", "in_seconds": 0, "out_seconds": 10, "transition_in": "dissolve", "transition_out": "dissolve", "transition_duration": 0.5, "reason": "VERSE_2: 雨街独行"},
+    {"id": "shot_12", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_12.mp4", "in_seconds": 0, "out_seconds": 12, "transition_in": "cut", "transition_out": "cut", "reason": "PRE_CHORUS_2: 两个世界"},
+    {"id": "shot_13", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_13.mp4", "in_seconds": 0, "out_seconds": 8, "transition_in": "cut", "transition_out": "cut", "reason": "CHORUS_2: 十字路口"},
+    {"id": "shot_14", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_14.mp4", "in_seconds": 0, "out_seconds": 5, "transition_in": "dissolve", "transition_out": "dissolve", "transition_duration": 0.5, "reason": "CHORUS_2: 樱花诀别"},
+    {"id": "shot_15", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_15.mp4", "in_seconds": 0, "out_seconds": 8, "transition_in": "flash_white", "transition_out": "flash_white", "transition_duration": 0.3, "reason": "POST_CHORUS_2: 循环迷局"},
+    {"id": "shot_16", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_16.mp4", "in_seconds": 0, "out_seconds": 6, "transition_in": "dissolve", "transition_out": "dissolve", "transition_duration": 0.5, "reason": "POST_CHORUS_2: 蜷缩疗伤"},
+    {"id": "shot_17", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_17.mp4", "in_seconds": 0, "out_seconds": 11, "transition_in": "dissolve", "transition_out": "dissolve", "transition_duration": 0.5, "reason": "BRIDGE: 窗前独影"},
+    {"id": "shot_18", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_18.mp4", "in_seconds": 0, "out_seconds": 8, "transition_in": "dissolve", "transition_out": "dissolve", "transition_duration": 0.5, "reason": "BRIDGE: 街的两端"},
+    {"id": "shot_19", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_19.mp4", "in_seconds": 0, "out_seconds": 7, "transition_in": "dissolve", "transition_out": "dissolve", "transition_duration": 0.5, "reason": "CHORUS_3: 最后一眼"},
+    {"id": "shot_20", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_20.mp4", "in_seconds": 0, "out_seconds": 12, "transition_in": "dissolve", "transition_out": "dissolve", "transition_duration": 0.5, "reason": "CHORUS_3: 叶落归根"},
+    {"id": "shot_21", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_21.mp4", "in_seconds": 0, "out_seconds": 11, "transition_in": "dissolve", "transition_out": "dissolve", "transition_duration": 0.5, "reason": "OUTRO: 夜车流光"},
+    {"id": "shot_22", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_22.mp4", "in_seconds": 0, "out_seconds": 13, "transition_in": "dissolve", "transition_out": "dissolve", "transition_duration": 0.5, "reason": "OUTRO: 幻梦残影"},
+    {"id": "shot_23", "source": "projects/noona-neomu-yeppeo-mv-01/assets/shot_23.mp4", "in_seconds": 0, "out_seconds": 15, "transition_in": "dissolve", "transition_out": "dissolve_to_black", "transition_duration": 1.0, "reason": "OUTRO: 告别与前行"}
+  ],
+  "render_runtime": "ffmpeg",
+  "renderer_family": "cinematic-trailer",
+  "audio": {
+    "music": {
+      "asset_id": "projects/noona-neomu-yeppeo-mv-01/audio/original_song.m4a",
+      "volume": 1.0,
+      "fade_in_seconds": 0.5,
+      "fade_out_seconds": 2.0
+    }
+  },
+  "subtitles": {
+    "enabled": true,
+    "style": "karaoke",
+    "source": "projects/noona-neomu-yeppeo-mv-01/idea/song-lyrics.ass",
+    "color": "#FFFFFF",
+    "outline_color": "#000000",
+    "position": "bottom-center"
+  }
+}

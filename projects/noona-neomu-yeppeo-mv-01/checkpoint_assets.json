@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "project_id": "noona-neomu-yeppeo-mv-01",
+  "pipeline_type": "music-video",
+  "stage": "assets",
+  "status": "completed",
+  "timestamp": "2026-07-30T09:01:31.423459+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "asset_manifest": {
+      "version": "1.0",
+      "assets": [
+        {
+          "id": "video_shots",
+          "type": "video",
+          "path": "projects/noona-neomu-yeppeo-mv-01/assets",
+          "source_tool": "yinghe_video",
+          "scene_id": "all_23_shots",
+          "model": "doubao-seedance-2.0",
+          "provider": "\u82f1\u548cSeedance 2.0",
+          "generation_summary": "23 AI video shots generated via Yinghe Seedance 2.0 API",
+          "cost_usd": 0,
+          "format": "mp4"
+        },
+        {
+          "id": "original_audio",
+          "type": "audio",
+          "path": "projects/noona-neomu-yeppeo-mv-01/audio/original_song.m4a",
+          "source_tool": "yt-dlp",
+          "scene_id": "all",
+          "provider": "YouTube/SHINee",
+          "generation_summary": "Original SHINee - Replay audio downloaded via yt-dlp",
+          "cost_usd": 0,
+          "format": "m4a"
+        },
+        {
+          "id": "ass_subtitles",
+          "type": "subtitle",
+          "path": "projects/noona-neomu-yeppeo-mv-01/idea/song-lyrics.ass",
+          "source_tool": "user_provided",
+          "scene_id": "all",
+          "generation_summary": "ASS subtitle file with Korean+English lyrics",
+          "cost_usd": 0,
+          "format": "ass"
+        }
+      ],
+      "total_cost_usd": 0,
+      "metadata": {
+        "total_shots": 23,
+        "total_video_size_mb": 78.0,
+        "provider": "\u82f1\u548cSeedance 2.0",
+        "audio_source": "SHINee - Replay (YouTube)"
+      }
+    }
+  }
+}
